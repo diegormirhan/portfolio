@@ -49,16 +49,21 @@ pt:
     - title: Infra & Dados
       items: [Docker, Git / CI-CD, AWS, PostgreSQL, MongoDB, Redis, Tauri, Electron]
   experience:
+    - period: Nov 2023 - Presente
+      title: Desenvolvedor Full Stack Autônomo
+      org: Seja Visto
+      description: Entrego sites e sistemas web para clientes reais, do levantamento de requisitos ao deploy. Sites institucionais com painel administrativo integrado com IA para o cliente editar o próprio conteúdo (CMS), blog com SEO e privacidade tratada em contrato. Dashboard de prospecção com login seguro, filtros, ranking, exportação em CSV e atualização em tempo real, e integração com WhatsApp com várias contas.
+      tags: [React, Node.js, CMS, IA, SEO, Docker, WhatsApp]
     - period: Jul 2024 - Mar 2025
       title: Desenvolvedor de Software
       org: Comando Geek Marketplace
       description: Administração, manutenção e desenvolvimento de funcionalidades da plataforma de marketplace geek, com aumento e retenção de usuários em 50%. Otimizações de performance e melhorias de UI/UX.
       tags: [WordPress, PHP, JavaScript, UI/UX, Marketplace]
     - period: Nov 2019 - Jun 2026
-      title: Atendimento e Gestão
-      org: Empreendimento Familiar
-      description: Atendimento ao cliente online e presencial no ramo hoteleiro, com comunicação direta, trabalho em equipe, gestão de tarefas e reservas e resolução de problemas.
-      tags: [Atendimento, Gestão, Resolução de problemas, Hospitalidade]
+      title: Atendimento ao Cliente em Hotelaria
+      org: Hotelaria
+      description: 7 anos de atendimento a hóspedes, online e presencial, com reservas, tarefas da operação em equipe, automação de processos e resolução de problemas com foco na satisfação do cliente.
+      tags: [Atendimento, Reservas, Automação de processos, Resolução de problemas, Hospitalidade]
   education:
     - period: Fev 2025 - Presente
       title: Bacharelado em Ciência da Computação
@@ -196,16 +201,21 @@ en:
     - title: Infra & Data
       items: [Docker, Git / CI-CD, AWS, PostgreSQL, MongoDB, Redis, Tauri, Electron]
   experience:
+    - period: Nov 2023 - Present
+      title: Freelance Full Stack Developer
+      org: Seja Visto
+      description: I deliver websites and web systems for real clients, from requirements gathering to deployment. Company websites with an AI-integrated admin panel so clients can edit their own content (CMS), a blog with SEO, and privacy handled by contract. A prospecting dashboard with secure login, filters, rankings, CSV export and real-time updates, plus a multi-account WhatsApp integration.
+      tags: [React, Node.js, CMS, AI, SEO, Docker, WhatsApp]
     - period: Jul 2024 - Mar 2025
       title: Software Developer
       org: Comando Geek Marketplace
       description: Administration, maintenance and feature development for the geek marketplace platform, growing and retaining users by 50%. Performance optimizations and UI/UX improvements.
       tags: [WordPress, PHP, JavaScript, UI/UX, Marketplace]
     - period: Nov 2019 - Jun 2026
-      title: Customer Service and Management
-      org: Family Business
-      description: Online and in-person customer service in the hospitality industry, with direct communication, teamwork, task and booking management and problem solving.
-      tags: [Customer service, Management, Problem solving, Hospitality]
+      title: Customer Service in Hospitality
+      org: Hospitality
+      description: 7 years of guest service, online and in person, covering bookings, team operations, process automation and problem solving with a focus on customer satisfaction.
+      tags: [Customer service, Bookings, Process automation, Problem solving, Hospitality]
   education:
     - period: Feb 2025 - Present
       title: BSc in Computer Science
