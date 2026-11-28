@@ -52,7 +52,7 @@ pt:
     - period: Nov 2023 - Presente
       title: Desenvolvedor Full Stack Autônomo
       org: Seja Visto
-      description: Entrego sites e sistemas web para clientes reais, do levantamento de requisitos ao deploy. Sites institucionais com painel administrativo integrado com IA para o cliente editar o próprio conteúdo (CMS), blog com SEO e privacidade tratada em contrato. Dashboard de prospecção com login seguro, filtros, ranking, exportação em CSV e atualização em tempo real, e integração com WhatsApp com várias contas.
+      description: Entrego sites e sistemas web para clientes reais, do levantamento de requisitos ao deploy. Sites institucionais com painel administrativo integrado com IA para o cliente editar o próprio conteúdo (CMS), blog com SEO e privacidade tratada em contrato. Dashboard de prospecção com login seguro, filtros, ranking, exportação em CSV e atualização em tempo real, integração com WhatsApp com várias contas e geração de artigos com IA com SEO preenchido.
       tags: [React, Node.js, CMS, IA, SEO, Docker, WhatsApp]
     - period: Jul 2024 - Mar 2025
       title: Desenvolvedor de Software
@@ -204,7 +204,7 @@ en:
     - period: Nov 2023 - Present
       title: Freelance Full Stack Developer
       org: Seja Visto
-      description: I deliver websites and web systems for real clients, from requirements gathering to deployment. Company websites with an AI-integrated admin panel so clients can edit their own content (CMS), a blog with SEO, and privacy handled by contract. A prospecting dashboard with secure login, filters, rankings, CSV export and real-time updates, plus a multi-account WhatsApp integration.
+      description: I deliver websites and web systems for real clients, from requirements gathering to deployment. Company websites with an AI-integrated admin panel so clients can edit their own content (CMS), a blog with SEO, and privacy handled by contract. A prospecting dashboard with secure login, filters, rankings, CSV export and real-time updates, a multi-account WhatsApp integration, and AI-generated articles with SEO filled in.
       tags: [React, Node.js, CMS, AI, SEO, Docker, WhatsApp]
     - period: Jul 2024 - Mar 2025
       title: Software Developer
