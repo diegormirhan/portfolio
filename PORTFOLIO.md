@@ -54,7 +54,7 @@ pt:
       org: Seja Visto
       description: Entrego sites e sistemas web para clientes reais, do levantamento de requisitos ao deploy. Sites institucionais com painel administrativo integrado com IA para o cliente editar o próprio conteúdo (CMS), blog com SEO e privacidade tratada em contrato. Dashboard de prospecção com login seguro, filtros, ranking, exportação em CSV e atualização em tempo real, integração com WhatsApp com várias contas e geração de artigos com IA com SEO preenchido.
       tags: [React, Node.js, CMS, IA, SEO, Docker, WhatsApp]
-    - period: Jul 2024 - Mar 2025
+    - period: Mai 2024 - Mai 2025
       title: Desenvolvedor de Software
       org: Comando Geek Marketplace
       description: Administração, manutenção e desenvolvimento de funcionalidades da plataforma de marketplace geek, com aumento e retenção de usuários em 50%. Otimizações de performance e melhorias de UI/UX.
@@ -206,7 +206,7 @@ en:
       org: Seja Visto
       description: I deliver websites and web systems for real clients, from requirements gathering to deployment. Company websites with an AI-integrated admin panel so clients can edit their own content (CMS), a blog with SEO, and privacy handled by contract. A prospecting dashboard with secure login, filters, rankings, CSV export and real-time updates, a multi-account WhatsApp integration, and AI-generated articles with SEO filled in.
       tags: [React, Node.js, CMS, AI, SEO, Docker, WhatsApp]
-    - period: Jul 2024 - Mar 2025
+    - period: May 2024 - May 2025
       title: Software Developer
       org: Comando Geek Marketplace
       description: Administration, maintenance and feature development for the geek marketplace platform, growing and retaining users by 50%. Performance optimizations and UI/UX improvements.
